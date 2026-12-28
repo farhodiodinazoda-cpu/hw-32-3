@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  background-color: white;
+  color: #303030;
+}
+
+header {
+  min-height: 40px;
+  padding: 0 14px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h3 {
+  font-size: 18px;
+  color: #b54d35;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  font-size: 12px;
+}
+
+nav a {
+  color: #333;
+  cursor: pointer;
+}
