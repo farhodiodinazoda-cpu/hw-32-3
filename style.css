@@ -96,6 +96,8 @@ footer {
   header {
     padding: 12px;
     gap: 12px;
+    display: flex;
+    flex-direction: column;
   }
 
   nav {
